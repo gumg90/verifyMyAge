@@ -5,9 +5,9 @@
     "passes": 3,
     "pending": 0,
     "failures": 0,
-    "start": "2026-12-18T17:01:55.279Z",
-    "end": "2026-12-18T17:02:01.268Z",
-    "duration": 5989,
+    "start": "2026-12-18T23:59:20.924Z",
+    "end": "2026-12-18T23:59:27.068Z",
+    "duration": 6144,
     "testsRegistered": 3,
     "passPercent": 100,
     "pendingPercent": 0,
@@ -18,7 +18,7 @@
   },
   "results": [
     {
-      "uuid": "a7a925a4-5862-463c-9918-4924bae17aa7",
+      "uuid": "934227c4-337c-41bf-a335-8afe72fb1ef2",
       "title": "",
       "fullFile": "cypress/e2e/web/web.cy.js",
       "file": "cypress/e2e/web/web.cy.js",
@@ -27,7 +27,7 @@
       "tests": [],
       "suites": [
         {
-          "uuid": "7a95a183-e75d-4656-85a2-70876f53db46",
+          "uuid": "20bbdff3-7629-4d1a-8221-1c6b008f9b33",
           "title": "BankBug",
           "fullFile": "",
           "file": "",
@@ -38,7 +38,7 @@
               "title": "Register accounts with amount",
               "fullTitle": "BankBug Register accounts with amount",
               "timedOut": null,
-              "duration": 2939,
+              "duration": 2782,
               "state": "passed",
               "speed": "fast",
               "pass": true,
@@ -47,8 +47,8 @@
               "context": null,
               "code": "cy.registerAccount(_userDataUtils.web.email1, _userDataUtils.web.name1, _userDataUtils.web.password);\ncy.validateRegister();",
               "err": {},
-              "uuid": "54e798d6-66ce-4766-8904-be277f6337ee",
-              "parentUUID": "7a95a183-e75d-4656-85a2-70876f53db46",
+              "uuid": "cc820528-1cf7-4af0-8768-ed294b72d56f",
+              "parentUUID": "20bbdff3-7629-4d1a-8221-1c6b008f9b33",
               "isHook": false,
               "skipped": false
             },
@@ -56,7 +56,7 @@
               "title": "Transfer between accounts",
               "fullTitle": "BankBug Transfer between accounts",
               "timedOut": null,
-              "duration": 1825,
+              "duration": 2064,
               "state": "passed",
               "speed": "fast",
               "pass": true,
@@ -65,8 +65,8 @@
               "context": null,
               "code": "const valueToTranfer = 100;\ncy.login(_userDataUtils.web.userRegistered, _userDataUtils.web.password);\ncy.transferToAccount(_userDataUtils.web.userToTransfer, _userDataUtils.web.userRegistered, valueToTranfer);\ncy.validateTransfer();\ncy.validateAmount(_userDataUtils.web.userToTransfer, _userDataUtils.web.userRegistered, valueToTranfer);",
               "err": {},
-              "uuid": "3ce0a1ba-6d72-4f69-a3c5-6668891396cc",
-              "parentUUID": "7a95a183-e75d-4656-85a2-70876f53db46",
+              "uuid": "7c95652c-4c04-4008-8e48-02fbe0594eee",
+              "parentUUID": "20bbdff3-7629-4d1a-8221-1c6b008f9b33",
               "isHook": false,
               "skipped": false
             },
@@ -74,7 +74,7 @@
               "title": "account logout",
               "fullTitle": "BankBug account logout",
               "timedOut": null,
-              "duration": 1170,
+              "duration": 1266,
               "state": "passed",
               "speed": "fast",
               "pass": true,
@@ -83,22 +83,22 @@
               "context": null,
               "code": "cy.login(_userDataUtils.web.userRegistered, _userDataUtils.web.password);\ncy.logout();\ncy.validateLogout();",
               "err": {},
-              "uuid": "f3abe51b-0bf7-4dc3-9aca-f9617b598d91",
-              "parentUUID": "7a95a183-e75d-4656-85a2-70876f53db46",
+              "uuid": "59407d0a-9b23-45fd-8b8e-4faea3483f91",
+              "parentUUID": "20bbdff3-7629-4d1a-8221-1c6b008f9b33",
               "isHook": false,
               "skipped": false
             }
           ],
           "suites": [],
           "passes": [
-            "54e798d6-66ce-4766-8904-be277f6337ee",
-            "3ce0a1ba-6d72-4f69-a3c5-6668891396cc",
-            "f3abe51b-0bf7-4dc3-9aca-f9617b598d91"
+            "cc820528-1cf7-4af0-8768-ed294b72d56f",
+            "7c95652c-4c04-4008-8e48-02fbe0594eee",
+            "59407d0a-9b23-45fd-8b8e-4faea3483f91"
           ],
           "failures": [],
           "pending": [],
           "skipped": [],
-          "duration": 5934,
+          "duration": 6112,
           "root": false,
           "rootEmpty": false,
           "_timeout": 2000
